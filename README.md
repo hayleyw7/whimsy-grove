@@ -39,6 +39,10 @@ In Album, choose **Album options → Export album** to download a JSON backup. *
 
 The original Git history is preserved. Historical Sites deployment files and notes are retained for provenance, but are not needed for GitHub Pages. Local data, dependencies, generated migrations, and build output are ignored by Git.
 
+## Privacy
+
+[Whimsy Grove privacy policy](https://bunhouselabs.com/whimsy-grove/privacy/).
+
 ## License
 
 **All rights reserved.** Except as permitted by applicable law or under GitHub’s Terms of Service, no rights are granted to reproduce, modify, distribute, sublicense, sell, or otherwise use Whimsy Grove’s original code, artwork, audio, or documentation without the prior written permission of the rights holder. See [LICENSE](LICENSE).
