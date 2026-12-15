@@ -6,7 +6,7 @@
 
 Create a whimsical scene with plants, creatures, weather, and whatever else belongs there.
 
-**Play online:** [https://bunhouse.itch.io/whimsy-grove/](https://bunhouse.itch.io/whimsy-grove/)
+**Play online:** [https://bunhouselabs.itch.io/whimsy-grove/](https://bunhouselabs.itch.io/whimsy-grove/)
 
 First-time visitors see the welcome page. Returning visitors in the same browser go straight to their last open grove. Select the Whimsy Grove title to revisit the welcome page. Selecting **Create** then resumes your current creation.
 
